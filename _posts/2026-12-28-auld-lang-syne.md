@@ -30,7 +30,7 @@ comments: ture
 ![友谊地久天长.png](https://files.seeusercontent.com/2026/12/28/2Suf/bff0376.png)
 ▲ 《外国名歌200首》音乐出版社 1958年
 
-如果逐段比较苏格兰语和邓译版的歌词，会发现邓词略去了原词各自买酒的段落，推测是这首歌的费里斯改编版就只有四段。四段格式在英文世界已有先例。至少在1904年出版的美国学校歌集中，便已出现了与邓译一致的四段版本。
+如果逐段比较苏格兰语和邓译版的歌词，会发现邓词略去了原词各自买酒的段落，推测是这首歌的费里斯改编版就只有四段。四段格式在英文世界已有先例，至少在1904年出版的美国学校歌集中，便已出现了与邓译一致的四段版本。
 
 ![Auld Lang Syne-NC.png](https://files.seeusercontent.com/2026/12/28/Jya9/Auld-Lang-Syne-NC.png)
 ▲ 《友谊地久天长》四段版曲谱片段 载于美国北卡罗来纳州[《暑期学校歌集》](https://upload.wikimedia.org/wikipedia/commons/b/b4/Song_collection_for_use_in_summer_schools_%28IA_songcollectionfo1920nort%29.pdf#page=110) 1921年
